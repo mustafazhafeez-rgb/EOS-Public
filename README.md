@@ -49,6 +49,7 @@ This repository contains a curated selection of independently written public art
 
 1. [Designing a Security Invariant That Can't Be Configured Away](case-studies/security-invariant-that-cant-be-configured-away.md)
 2. [Independent Engineering Tool — From Observed Need to Working Solution](case-studies/independent-engineering-tool.md)
+3. [Human-Directed Multi-Platform AI Workflows](case-studies/human-directed-multi-platform-ai-workflows.md)
 
 ### Published project
 
