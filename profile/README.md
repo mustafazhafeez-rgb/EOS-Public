@@ -1,33 +1,24 @@
-# GitHub Profile README — Draft, Not Yet Verified
+# Mustafa Hafeez
 
-**This file is not part of this repository's own published content.** GitHub treats a repository named exactly after your username (e.g. `github.com/<username>/<username>`) specially: its `README.md` is rendered on your profile page. This file is a *draft* for that separate, special repository — kept here for now only because this is where the drafting work is happening.
+Electrical engineer focused on turning complex engineering systems into reliable real-world outcomes. My experience spans automotive engineering, robotics, manufacturing, process engineering, and hands-on systems validation.
 
-**Every bracketed placeholder below needs your own review before this goes anywhere.** Nothing in this draft states a specific job title, employer, years of experience, or metric — those are facts about you that I have not independently verified this session, and this repository's own publication boundary explicitly refuses to let an unverified claim about a person pass through it, including about the repository's owner.
+I’m interested in systems test and verification, robotics and field deployment, hardware/software integration, and practical AI-enabled engineering workflows.
 
----
+## Focus areas
 
-```markdown
-### [Your name]
+- Systems testing, troubleshooting, and validation
+- Robotics and autonomous-equipment environments
+- Manufacturing and process engineering
+- Hardware/software integration
+- Engineering documentation and traceability
+- Human-directed AI-assisted tool development
 
-[One or two sentences: what kind of engineer you are, and what you're
-currently focused on. Specific and true, not generic.]
+## Selected public work
 
-**Technical Skills**
-- **Hardware-in-the-Loop (HIL) Testing:** Proficient in testing hardware/software interactions in simulated environments, including test setup, execution, and evaluation of system behavior.
+- [EOS-Public](https://github.com/mustafazhafeez-rgb/EOS-Public) — a deliberately curated portfolio of independent engineering work and generalized engineering case studies.
 
-**What's here:**
-- [`eos-public`](https://github.com/<username>/eos-public) — a portfolio
-  of real projects and the personal engineering-operating discipline
-  behind them.
-- [`eos-agent-gateway`](https://github.com/<username>/eos-agent-gateway)
-  — [one line describing it once it's public, if it becomes public].
+## How I work
 
-[Optional: 2-3 links — LinkedIn, a personal site, however you want to
-be reached professionally.]
-```
+I value practical problem-solving, clear technical evidence, disciplined execution, and tools that reduce friction without obscuring engineering judgment.
 
-## Before you use this
-
-- Fill in every bracket with something you can defend in an interview.
-- Decide whether `eos-agent-gateway` is actually meant to go public before linking it — it is not part of this Foundation v1 pass, and making a private repository's existence known is itself a publication decision, not a drafting one.
-- This draft intentionally says nothing about compensation, employer, or specific dates — keep it that way unless you have a specific reason not to.
+This profile describes my independent professional interests and work. It does not represent or disclose the work, systems, or confidential information of any employer or client.
