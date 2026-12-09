@@ -4,6 +4,7 @@
 
 ## Published project pages
 
+- **[Engineering a Verifiable Document-Readiness Workflow](document-readiness-workflow.md)** — a general evidence-management and verification process for improving completeness, traceability, and human review in document-heavy workflows.
 - **[Remote Engineering Workstation](remote-engineering-workstation.md)** — an incremental approach to making an existing workstation remotely accessible for AI-assisted engineering work, while keeping persistent project records in version control.
 
 ## Candidate future additions
