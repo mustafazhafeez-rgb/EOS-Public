@@ -1,27 +1,39 @@
 # Mustafa Hafeez
 
-Electrical engineer with a B.S.E.E. from Iowa State University (2017) and hands-on experience spanning automotive engineering, robotics, manufacturing, process engineering, and systems validation.
+**Electrical Engineer | Systems Test & Validation | Robotics & Field Systems | Manufacturing & Process Engineering**
 
-I focus on understanding how complex systems behave in real operating environments, identifying practical problems, and turning those observations into working solutions and repeatable engineering processes.
+B.S.E.E., Iowa State University (2017). My professional background spans advanced manufacturing, electromechanical testing, autonomous-vehicle fleet operations, automotive validation, international process engineering, and current hands-on work in robotics-related and industrial field systems.
+
+## Career background
+
+- **Advanced manufacturing / process engineering — 3.5 years:** manufacturing process support, production troubleshooting, equipment-related problem solving, and process improvement.
+- **Electromechanical testing — 6 months:** motor and hardware testing, test execution, and evaluation of electromechanical behavior.
+- **Autonomous-vehicle operations — 1 year:** fleet technical support, vehicle troubleshooting, operational readiness, and field issue resolution.
+- **Automotive validation — 8 months:** vehicle testing, validation support, technical troubleshooting, and performance-oriented systems.
+- **International process engineering — Dubai:** process engineering in an industrial operating environment.
+- **Robotics and industrial field systems — current:** hands-on field support, electrical harnesses, connectors, crimping, hardware troubleshooting, and equipment-level problem solving.
+
+## Technical capabilities
+
+- Electrical and electromechanical systems; motor testing; wiring, harnesses, connectors, and crimping
+- Systems integration, test, verification, and validation
+- Hardware-in-the-loop (HIL) test-environment setup and documentation
+- Multi-environment test planning and test execution
+- Equipment commissioning procedures and operational readiness
+- QA records, evidence capture, traceability, and technical documentation
+- Manufacturing and process engineering; production and equipment troubleshooting
+- Remote QA coordination and distributed-team technical collaboration
+- Applied AI tools and workflow automation, with human review and control
 
 ## Professional interests
 
-- Systems integration, test, and verification
-- Hardware/software integration and troubleshooting
-- Robotics, autonomous equipment, and field systems
-- Automotive and electromechanical systems
-- Manufacturing and process engineering
-- Engineering documentation, traceability, and change control
-- Applied AI tools for engineering and workflow automation
+Systems integration and verification, robotics deployment, field engineering, autonomous and industrial systems, electromechanical products, manufacturing/process engineering, and applied AI for engineering productivity.
 
-I am especially interested in systems test and validation, robotics deployment, and practical engineering automation.
+I value evidence-based engineering, practical troubleshooting, repeatable processes, systems-level thinking, and clear technical records.
 
-## Selected public work
+## Public work
 
-- [EOS-Public](https://github.com/mustafazhafeez-rgb/EOS-Public) — a curated portfolio of engineering case studies, project documentation, and practical engineering methods.
+- [EOS-Public engineering portfolio](https://github.com/mustafazhafeez-rgb/EOS-Public)
+- [Medium writing](https://medium.com/@mustafazhafeez)
 
-## Engineering approach
-
-I value evidence over assumption, systems-level thinking, disciplined verification, practical execution, and clear technical records. I distinguish demonstrated results from work that remains exploratory or in development.
-
-This profile describes my independent professional experience and interests. It does not represent or disclose the work, systems, or confidential information of any employer or client.
+This profile intentionally omits employer, client, contract, site, product, and proprietary project identifiers. It describes my independent professional background and interests only.
