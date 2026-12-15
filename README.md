@@ -27,7 +27,7 @@ Durations are approximate and describe the experience represented in my professi
 - **Manufacturing and process engineering:** process support, production troubleshooting, practical process improvement, and design-for-manufacturing awareness.
 - **Quality and engineering records:** QA documentation, evidence capture, traceability, commissioning procedures, technical documentation, and change-aware records.
 - **Distributed engineering support:** remote QA coordination and technical collaboration across distributed teams.
-- **Applied engineering automation:** independent exploration of AI-assisted tools and workflow automation to reduce repetitive work while retaining human review and control.
+- **Applied engineering automation:** PowerShell scripting, AI-assisted development, and practical workflow utilities supporting test execution and reducing repetitive engineering work while retaining human review and control.
 
 ## Professional focus
 
@@ -50,6 +50,7 @@ This repository contains a curated selection of independently written public art
 1. [Designing a Security Invariant That Can't Be Configured Away](case-studies/security-invariant-that-cant-be-configured-away.md)
 2. [Independent Engineering Tool — From Observed Need to Working Solution](case-studies/independent-engineering-tool.md)
 3. [Human-Directed Multi-Platform AI Workflows](case-studies/human-directed-multi-platform-ai-workflows.md)
+4. [Removing Friction from Engineering Test Workflows](case-studies/engineering-workflow-automation.md)
 
 ### Published project
 
