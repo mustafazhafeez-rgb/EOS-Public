@@ -29,6 +29,12 @@ Durations and dates are approximate and describe the experience represented in m
 - **Distributed engineering support:** remote QA coordination and technical collaboration across distributed teams.
 - **Applied engineering automation:** PowerShell scripting, AI-assisted development, and practical workflow utilities supporting test execution and reducing repetitive engineering work while retaining human review and control.
 
+## Professional recognition
+
+- **2026 Employee Award nominee** — Nominated by coworkers at an autonomous-systems organization for translating field and hardware-in-the-loop (HIL) testing experience into structured technical documentation used across the team.
+
+Company, customer, project, and internal-documentation details are intentionally omitted.
+
 ## Professional focus
 
 I am interested in systems integration, test and verification, robotics deployment, field engineering, electromechanical systems, manufacturing/process engineering, and applied AI for engineering productivity.
