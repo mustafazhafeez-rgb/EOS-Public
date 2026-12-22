@@ -7,9 +7,10 @@ B.S.E.E., Iowa State University (2017). My professional background spans advance
 ## Career background
 
 - **EV systems integration engineering, advanced manufacturing — 3.5 years:** electric-vehicle system integration in high-volume production, electrical and mechanical diagnosis, validation, and troubleshooting.
-- **Electromechanical testing — 6 months:** motor and hardware testing, test execution, and evaluation of electromechanical behavior.
-- **Autonomous-vehicle operations — 1 year:** fleet technical support, vehicle troubleshooting, operational readiness, and field issue resolution.
-- **Automotive validation — 8 months:** vehicle testing, validation support, technical troubleshooting, and performance-oriented systems.
+- **Autonomous-vehicle operations — 6 months:** fleet technical support, vehicle troubleshooting, operational readiness, and field issue resolution.
+- **Automotive validation — 2023:** vehicle testing, validation support, technical troubleshooting, and performance-oriented systems.
+- **Mechanical technician, engineering and technical services — November 2024 to March 2025:** mechanical technician work supporting client-facing operations.
+- **Electromechanical systems engineering — March 2025 to January 2026:** system design and integration support, electrical and mechanical troubleshooting, and testing and validation support.
 - **International process engineering — Dubai:** process engineering in an industrial operating environment.
 
 ## Technical capabilities

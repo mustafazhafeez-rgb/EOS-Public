@@ -8,15 +8,16 @@ I work across the boundary between engineering design and real-world operation: 
 
 The following is a company-neutral summary of my career. Employer, client, contract, site, product, and proprietary project identifiers are intentionally excluded.
 
-| Experience | Approximate duration | Professional scope |
+| Experience | Approximate duration or dates | Professional scope |
 |---|---:|---|
 | EV systems integration engineer — advanced manufacturing | 3.5 years | Electric-vehicle system integration in a high-volume production environment, electrical and mechanical diagnosis, validation, and troubleshooting. |
-| Electromechanical test — consumer technology | 6 months | Motor and electromechanical product testing, test execution, and hardware behavior evaluation. |
-| Autonomous-vehicle fleet operations — automotive technology | 1 year | Hands-on fleet technical support, vehicle troubleshooting, operational readiness, and field issue resolution. |
-| Automotive validation — vehicle engineering | 8 months | Vehicle validation and testing, test execution, technical troubleshooting, and performance-oriented vehicle systems. |
+| Autonomous-vehicle fleet operations — automotive technology | 6 months | Hands-on fleet technical support, vehicle troubleshooting, operational readiness, and field issue resolution. |
+| Automotive validation — vehicle engineering | 2023 | Vehicle validation and testing, test execution, technical troubleshooting, and performance-oriented vehicle systems. |
+| Mechanical technician — engineering and technical services | November 2024 – March 2025 | Mechanical technician work supporting client-facing operations. |
+| Electromechanical systems engineer | March 2025 – January 2026 | Electromechanical system design and integration support, electrical and mechanical troubleshooting, and testing and validation support. |
 | Process engineering — international industrial operations | Role in Dubai | Process engineering in an industrial operating environment, with a focus on practical process and operational improvement. |
 
-Durations are approximate and describe the experience represented in my professional history; this summary intentionally avoids naming organizations or disclosing employer-specific work.
+Durations and dates are approximate and describe the experience represented in my professional history; this summary intentionally avoids naming organizations or disclosing employer-specific work.
 
 ## Technical capabilities
 
