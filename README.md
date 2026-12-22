@@ -15,7 +15,6 @@ The following is a company-neutral summary of my career. Employer, client, contr
 | Autonomous-vehicle fleet operations — automotive technology | 1 year | Hands-on fleet technical support, vehicle troubleshooting, operational readiness, and field issue resolution. |
 | Automotive validation — vehicle engineering | 8 months | Vehicle validation and testing, test execution, technical troubleshooting, and performance-oriented vehicle systems. |
 | Process engineering — international industrial operations | Role in Dubai | Process engineering in an industrial operating environment, with a focus on practical process and operational improvement. |
-| Robotics and industrial field systems — current work | Current | Field-facing support for industrial equipment and robotics-related systems, including electrical harness work, connectors, crimping, hardware troubleshooting, and equipment-level problem solving. |
 
 Durations are approximate and describe the experience represented in my professional history; this summary intentionally avoids naming organizations or disclosing employer-specific work.
 
@@ -48,9 +47,7 @@ This repository contains a curated selection of independently written public art
 ### Published case studies
 
 1. [Designing a Security Invariant That Can't Be Configured Away](case-studies/security-invariant-that-cant-be-configured-away.md)
-2. [Independent Engineering Tool — From Observed Need to Working Solution](case-studies/independent-engineering-tool.md)
-3. [Human-Directed Multi-Platform AI Workflows](case-studies/human-directed-multi-platform-ai-workflows.md)
-4. [Removing Friction from Engineering Test Workflows](case-studies/engineering-workflow-automation.md)
+2. [Human-Directed Multi-Platform AI Workflows](case-studies/human-directed-multi-platform-ai-workflows.md)
 
 ### Published project
 

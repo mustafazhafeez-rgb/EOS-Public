@@ -2,7 +2,7 @@
 
 **Electrical Engineer | Systems Test & Validation | Robotics & Field Systems | Manufacturing & Process Engineering**
 
-B.S.E.E., Iowa State University (2017). My professional background spans advanced manufacturing, electromechanical testing, autonomous-vehicle fleet operations, automotive validation, international process engineering, and current hands-on work in robotics-related and industrial field systems.
+B.S.E.E., Iowa State University (2017). My professional background spans advanced manufacturing, electromechanical testing, autonomous-vehicle fleet operations, automotive validation, and international process engineering.
 
 ## Career background
 
@@ -11,7 +11,6 @@ B.S.E.E., Iowa State University (2017). My professional background spans advance
 - **Autonomous-vehicle operations — 1 year:** fleet technical support, vehicle troubleshooting, operational readiness, and field issue resolution.
 - **Automotive validation — 8 months:** vehicle testing, validation support, technical troubleshooting, and performance-oriented systems.
 - **International process engineering — Dubai:** process engineering in an industrial operating environment.
-- **Robotics and industrial field systems — current:** hands-on field support, electrical harnesses, connectors, crimping, hardware troubleshooting, and equipment-level problem solving.
 
 ## Technical capabilities
 
