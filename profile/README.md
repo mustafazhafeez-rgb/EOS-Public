@@ -6,7 +6,7 @@ B.S.E.E., Iowa State University (2017). My professional background spans advance
 
 ## Career background
 
-- **Advanced manufacturing / process engineering — 3.5 years:** manufacturing process support, production troubleshooting, equipment-related problem solving, and process improvement.
+- **EV systems integration engineering, advanced manufacturing — 3.5 years:** electric-vehicle system integration in high-volume production, electrical and mechanical diagnosis, validation, and troubleshooting.
 - **Electromechanical testing — 6 months:** motor and hardware testing, test execution, and evaluation of electromechanical behavior.
 - **Autonomous-vehicle operations — 1 year:** fleet technical support, vehicle troubleshooting, operational readiness, and field issue resolution.
 - **Automotive validation — 8 months:** vehicle testing, validation support, technical troubleshooting, and performance-oriented systems.

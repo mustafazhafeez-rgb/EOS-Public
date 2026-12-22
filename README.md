@@ -10,7 +10,7 @@ The following is a company-neutral summary of my career. Employer, client, contr
 
 | Experience | Approximate duration | Professional scope |
 |---|---:|---|
-| Manufacturing / process engineering technician — advanced manufacturing | 3.5 years | Production-process support, equipment and process troubleshooting, practical engineering problem-solving, and manufacturing operations. |
+| EV systems integration engineer — advanced manufacturing | 3.5 years | Electric-vehicle system integration in a high-volume production environment, electrical and mechanical diagnosis, validation, and troubleshooting. |
 | Electromechanical test — consumer technology | 6 months | Motor and electromechanical product testing, test execution, and hardware behavior evaluation. |
 | Autonomous-vehicle fleet operations — automotive technology | 1 year | Hands-on fleet technical support, vehicle troubleshooting, operational readiness, and field issue resolution. |
 | Automotive validation — vehicle engineering | 8 months | Vehicle validation and testing, test execution, technical troubleshooting, and performance-oriented vehicle systems. |
